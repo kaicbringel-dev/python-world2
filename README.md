@@ -1,8 +1,8 @@
 # Python Control Flow | Estruturas de Controle Python
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-Lógica%20de%20Programação-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge">
-  <img src="https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge" alt="Status Badge">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge">
+   <img src="https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge" alt="Status Badge">
 </div>
 
 ---
